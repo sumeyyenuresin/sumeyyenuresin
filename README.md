@@ -46,6 +46,7 @@
 | Proje | Açıklama |
 |---|---|
 | [DeepLearning2](https://github.com/sumeyyenuresin/DeepLearning2) | CNN ile T-Rex oyununu oynayan yapay zekâ, gerçek zamanlı rakam sınıflandırma, R-CNN, YOLOv3 ve SSD ile nesne tespiti |
+| [YOLOv4-Nesne-Tanima](https://github.com/sumeyyenuresin/YOLOv4-Nesne-Tanima) | YOLOv4 ve OpenCV DNN ile resim, video ve webcam üzerinde gerçek zamanlı nesne tespiti |
 | [DeepLearning](https://github.com/sumeyyenuresin/DeepLearning) | OpenCV ile nesne tespiti ve MOT17 üzerinde çoklu nesne takibi |
 | [opencvDersleri](https://github.com/sumeyyenuresin/opencvDersleri) | 20 bölümde OpenCV: yüz, göz, araç ve plaka algılama, araç sayma, OCR |
 | [PyimageSearch2](https://github.com/sumeyyenuresin/PyimageSearch2) | Panorama, seam carving, bulanıklık ve barkod tespiti gibi 6 görüntü işleme projesi |
