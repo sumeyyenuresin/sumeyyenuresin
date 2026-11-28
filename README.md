@@ -31,6 +31,16 @@
 | [Quantum-Bridge](https://github.com/sumeyyenuresin/quantum-bridge) | Eşdeğerlik doğrulamalı, kayıpsız Qiskit ⇄ PennyLane devre dönüşümü ve sıfır-gürültü ekstrapolasyonu (ZNE). 191 test, Zenodo DOI ve preprint |
 | [Qiskit_Giris](https://github.com/sumeyyenuresin/Qiskit_Giris) | Kuantum bilgi, kuantum algoritmaları, açık kuantum sistemleri ve kuantum hata düzeltme üzerine 4 bölümlük notebook serisi |
 
+### 🤝 Açık kaynak katkıları
+
+| Proje | Katkı |
+|---|---|
+| [PennyLaneAI/pennylane](https://github.com/PennyLaneAI/pennylane) | [#10127](https://github.com/PennyLaneAI/pennylane/pull/10127): `default.clifford` ölçüm testlerinde shot sayısını azalttım |
+| [Qiskit/documentation](https://github.com/Qiskit/documentation) | [#5618](https://github.com/Qiskit/documentation/pull/5618): Hatalı Activity Tracker linkini düzelttim |
+| [qclib/qclib](https://github.com/qclib/qclib) | [#216](https://github.com/qclib/qclib/pull/216): Qiskit sürümünü 3'ün altıyla sınırladım |
+| [clemens-sauer-possel/tvha](https://github.com/clemens-sauer-possel/tvha) | [#2](https://github.com/clemens-sauer-possel/tvha/pull/2): Bağımlılıkları Qiskit SDK v2 için güncelledim |
+| [tatopenn-cell/Dense-Evolution-Discovery](https://github.com/tatopenn-cell/Dense-Evolution-Discovery) | [#237](https://github.com/tatopenn-cell/Dense-Evolution-Discovery/pull/237): Panel motor gezginini düzelttim |
+
 ### 👁️ Bilgisayarlı görü ve derin öğrenme
 
 | Proje | Açıklama |
