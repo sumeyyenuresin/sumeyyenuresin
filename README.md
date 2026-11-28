@@ -7,7 +7,7 @@
 
 - ⚛️ Qiskit ⇄ PennyLane devre dönüşümü ve hata azaltma (ZNE) üzerine açık kaynak bir kütüphane geliştirdim: [Quantum-Bridge](https://github.com/sumeyyenuresin/quantum-bridge)
 - 👁️ OpenCV ve derin öğrenme ile nesne tespiti, nesne takibi ve görüntü işleme projeleri yapıyorum
-- 🌐 Web sitem: [madonnarossa.me](https://madonnarossa.me)
+- 🌐 Web sitem: [sumeyyenuresin.github.io](https://sumeyyenuresin.github.io)
 - 🔬 ORCID: [0009-0000-6987-9787](https://orcid.org/0009-0000-6987-9787)
 - 💼 LinkedIn: [Sümeyye Nur Esin](https://www.linkedin.com/in/s%C3%BCmeyye-nur-esin-4849a6292/)
 
