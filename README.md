@@ -1,0 +1,48 @@
+# Merhaba, ben Sümeyye Nur Esin 👋
+
+**Sakarya Uygulamalı Bilimler Üniversitesi, Bilgisayar Mühendisliği** öğrencisiyim.
+**Kuantum hesaplama**, **bilgisayarlı görü** ve **veri bilimi** üzerine çalışıyorum.
+
+*Computer Engineering student working on quantum computing, computer vision and data science.*
+
+- ⚛️ Qiskit ⇄ PennyLane devre dönüşümü ve hata azaltma (ZNE) üzerine açık kaynak bir kütüphane geliştirdim: [Quantum-Bridge](https://github.com/sumeyyenuresin/quantum-bridge)
+- 👁️ OpenCV ve derin öğrenme ile nesne tespiti, nesne takibi ve görüntü işleme projeleri yapıyorum
+- 🌐 Web sitem: [madonnarossa.me](https://madonnarossa.me)
+- 🔬 ORCID: [0009-0000-6987-9787](https://orcid.org/0009-0000-6987-9787)
+- 💼 LinkedIn: [Sümeyye Nur Esin](https://www.linkedin.com/in/s%C3%BCmeyye-nur-esin-4849a6292/)
+
+### 🛠 Teknolojiler
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?logo=qiskit&logoColor=white)
+![PennyLane](https://img.shields.io/badge/PennyLane-1F1F1F)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+
+### ⚛️ Kuantum hesaplama
+
+| Proje | Açıklama |
+|---|---|
+| [Quantum-Bridge](https://github.com/sumeyyenuresin/quantum-bridge) | Eşdeğerlik doğrulamalı, kayıpsız Qiskit ⇄ PennyLane devre dönüşümü ve sıfır-gürültü ekstrapolasyonu (ZNE). 191 test, Zenodo DOI ve preprint |
+| [Qiskit_Giris](https://github.com/sumeyyenuresin/Qiskit_Giris) | Kuantum bilgi, kuantum algoritmaları, açık kuantum sistemleri ve kuantum hata düzeltme üzerine 4 bölümlük notebook serisi |
+
+### 👁️ Bilgisayarlı görü ve derin öğrenme
+
+| Proje | Açıklama |
+|---|---|
+| [DeepLearning2](https://github.com/sumeyyenuresin/DeepLearning2) | CNN ile T-Rex oyununu oynayan yapay zekâ, gerçek zamanlı rakam sınıflandırma, R-CNN, YOLOv3 ve SSD ile nesne tespiti |
+| [DeepLearning](https://github.com/sumeyyenuresin/DeepLearning) | OpenCV ile nesne tespiti ve MOT17 üzerinde çoklu nesne takibi |
+| [opencvDersleri](https://github.com/sumeyyenuresin/opencvDersleri) | 20 bölümde OpenCV: yüz, göz, araç ve plaka algılama, araç sayma, OCR |
+| [PyimageSearch2](https://github.com/sumeyyenuresin/PyimageSearch2) | Panorama, seam carving, bulanıklık ve barkod tespiti gibi 6 görüntü işleme projesi |
+
+### 📊 Veri bilimi ve diğer
+
+| Proje | Açıklama |
+|---|---|
+| [PowerCo Churn Analysis](https://github.com/sumeyyenuresin/powerco-customer-churn-analysis) | BCG X Data Science Job Simulation: müşteri kaybı analizi ve tahmin modeli |
+| [Mobil-Web-To-Do](https://github.com/sumeyyenuresin/Mobil-Web-To-Do) | Öncelik, etiket, kategori ve hatırlatıcı özellikli görev yönetimi uygulaması |
