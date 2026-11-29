@@ -14,6 +14,7 @@
 ### 🛠 Teknolojiler
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 ![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?logo=qiskit&logoColor=white)
 ![PennyLane](https://img.shields.io/badge/PennyLane-1F1F1F)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
@@ -23,12 +24,18 @@
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
 ### ⚛️ Kuantum hesaplama
 
 | Proje | Açıklama |
 |---|---|
 | [Quantum-Bridge](https://github.com/sumeyyenuresin/quantum-bridge) | Eşdeğerlik doğrulamalı, kayıpsız Qiskit ⇄ PennyLane devre dönüşümü ve sıfır-gürültü ekstrapolasyonu (ZNE). 191 test, Zenodo DOI ve preprint |
+| [qsim-cpp](https://github.com/sumeyyenuresin/qsim-cpp) | C++17 durum vektörü simülatörü: OpenMP paralel kapı çekirdekleri, gürültü, pybind11 ile Python desteği. 22 kübitte NumPy'dan 9× hızlı |
+| [qlang](https://github.com/sumeyyenuresin/qlang) | OpenQASM 2/3'e derlenen küçük bir kuantum dili: lexer, parser, anlamsal kontrol ve birebir doğru optimizasyon |
+| [quantum-bridge-api](https://github.com/sumeyyenuresin/quantum-bridge-api) | Quantum-Bridge için FastAPI servisi: çeviri, gradyan ve ZNE uç noktaları, PostgreSQL, Docker |
 | [Qiskit_Giris](https://github.com/sumeyyenuresin/Qiskit_Giris) | Kuantum bilgi, kuantum algoritmaları, açık kuantum sistemleri ve kuantum hata düzeltme üzerine 4 bölümlük notebook serisi |
 
 ### 🤝 Açık kaynak katkıları
@@ -46,7 +53,7 @@
 | Proje | Açıklama |
 |---|---|
 | [DeepLearning2](https://github.com/sumeyyenuresin/DeepLearning2) | CNN ile T-Rex oyununu oynayan yapay zekâ, gerçek zamanlı rakam sınıflandırma, R-CNN, YOLOv3 ve SSD ile nesne tespiti |
-| [YOLOv4-Nesne-Tanima](https://github.com/sumeyyenuresin/YOLOv4-Nesne-Tanima) | YOLOv4 ve OpenCV DNN ile resim, video ve webcam üzerinde gerçek zamanlı nesne tespiti |
+| [YOLOv4-Nesne-Tanima](https://github.com/sumeyyenuresin/YOLOv4-Nesne-Tanima) | YOLOv4 ve OpenCV DNN ile resim, video ve webcam üzerinde nesne tespiti; Gradio web demosu ve testler |
 | [DeepLearning](https://github.com/sumeyyenuresin/DeepLearning) | OpenCV ile nesne tespiti ve MOT17 üzerinde çoklu nesne takibi |
 | [opencvDersleri](https://github.com/sumeyyenuresin/opencvDersleri) | 20 bölümde OpenCV: yüz, göz, araç ve plaka algılama, araç sayma, OCR |
 | [PyimageSearch2](https://github.com/sumeyyenuresin/PyimageSearch2) | Panorama, seam carving, bulanıklık ve barkod tespiti gibi 6 görüntü işleme projesi |
